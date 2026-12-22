@@ -35,3 +35,13 @@ PB_UTIL.Developer({
   loc = true,
   colour = HEX('eea858')
 })
+PB_UTIL.Developer({
+  name = 'nixonei',
+  loc = true,
+  colour = HEX('eea858')
+})
+PB_UTIL.Developer({
+  name = '.hehey',
+  loc = true,
+  colour = HEX('eea858')
+})

@@ -8,11 +8,11 @@ SMODS.Joker {
     config ={
         extra = {
             mult = 0,
-            multscale = 2
+            multscale = 1
         }
     },
     rarity = 1,
-    cost = 6,
+    cost = 5,
   loc_vars = function(self, info_queue, card) -- taken from vanilla remade 
         local calendar_card = G.GAME.current_round.roses_calendar_card or { rank = 'Ace', suit = 'Spades' }
         return { 

@@ -5,8 +5,6 @@ PB_UTIL.Paperclip {
   badge_colour = G.C.ROSES_DIAMOND,
   shiny = true,
   config = {
-    money = 1,
-    max_money = 10,
   }
   --hi
 }

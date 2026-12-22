@@ -1,6 +1,7 @@
 PB_UTIL.MinorArcana {
   key = 'ten_of_relics',
   config = {
+    min_highlighted = 5,
     max_highlighted = 5,
     extra = {
     numerator = 1,
@@ -8,7 +9,7 @@ PB_UTIL.MinorArcana {
     }
   },
   atlas = 'consumables',
-  pos = { x = 1, y = 1 },
+  pos = { x = 2, y = 1 },
   paperback = {
     requires_paperclips = false
   },

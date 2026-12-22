@@ -8,7 +8,7 @@ SMODS.Joker {
     config ={
         extra = {
             xmult = 1,
-            multscale = 0.1,
+            multscale = 0.25,
             poker_hands = 'Full House'
         }
     },

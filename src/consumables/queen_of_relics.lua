@@ -12,7 +12,7 @@ PB_UTIL.MinorArcana {
     'destroy_card'
   },
   atlas = 'consumables',
-  pos = { x = 3, y = 1 },
+  pos = { x = 5, y = 1 },
   paperback_credit = {
     coder = { 'kesooop' },
     artist = { 'kesooop' }
@@ -21,8 +21,7 @@ PB_UTIL.MinorArcana {
   loc_vars = function(self, info_queue, card)
     return {
       vars = {
-        card.ability.min_highlighted,
-        card.ability.extra.rank_change
+        card.ability.rank_change
       }
     }
   end,

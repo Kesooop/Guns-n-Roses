@@ -17,6 +17,12 @@ return {
                     'discarded, {C:attention}resets{} after scoring'
                 },
             },
+            m_roses_leather = {
+                name = "Leather Card",
+                text = {
+                    'no clue lmao'
+                },
+            },
           },
         Joker = {
             j_roses_joker1 = {
@@ -39,7 +45,7 @@ return {
                 }
             },
             j_roses_hell = {
-                name = 'Hell Itself',
+                name = 'The Hand of the King',
                 text = {
                     {
                         'Each played card has a {C:green}#1# in #2#{} chance',
@@ -50,6 +56,13 @@ return {
                         'for each card destroyed this way',
                         '{C:inactive}(Currently {X:mult,C:white}X#3#{} {C:inactive}Mult)'
                     }
+                }
+            },
+            j_roses_still_life = {
+                name = 'Still Life',
+                text = {
+          "Copies the ability",
+          "of centermost {C:attention}Joker{}"
                 }
             },
             j_roses_calendar = {
@@ -75,6 +88,20 @@ return {
                   "if hand contains a {C:attention}Full{} {C:roses_house}House{}",
                   "and all scoring suits are {C:paperback_dark_suit}dark{}",
                   "{C:inactive}(Currently {X:mult,C:white}X#1#{} {C:inactive}Mult)"
+                 },
+             },
+             j_roses_journal_1 = {
+                name = "Journal 1",
+                text = {
+                  "{C:paperback_minor_arcana}Minor Arcana{} cards may appear in the {C:attention}shop{},",
+                  "{C:attention}-1{} booster pack size"
+                 },
+             },
+             j_roses_tarot_cloth = {
+                name = "Tarot Cloth",
+                text = {
+                  "After using {C:attention}10{} {C:paperback_minor_arcana}Minor Arcana{} cards,",
+                  "create a {C:paperback_minor_arcana}Page of Vessels{}",
                  },
              },
         },
@@ -142,8 +169,11 @@ return {
       c_roses_eight_of_relics = {
         name = "Eight of Vessels",
         text = {
-          "Add an {C:roses_indigo}Indigo Clip{} to",
-          "{C:attention}#1#{} selected card"
+          "Destroy selected {C:attention}Joker{} and",
+          "create {C:attention}2{} random {C:tarot}Tarot{}, {C:planet}Planet{}",
+          "or {C:paperback_minor_arcana}Minor Arcana{} cards",
+          "{C:inactive}(Must have room){}"
+
         }
     },
        c_roses_nine_of_relics = {
@@ -194,6 +224,28 @@ return {
           "{C:attention}#1#{} selected card"
         }
       }, 
+      c_roses_prince_of_cups = {
+        name = "Prince of Cups",
+        text = {
+          "Add a {C:roses_diamond}Polychrome Clip{} to",
+          "{C:attention}#1#{} selected card"
+        }
+      }, 
+      c_roses_princess_of_cups = {
+        name = "Princess of Cups",
+        text = {
+          "Add an {C:roses_indigo}Indigo Clip{} to",
+          "{C:attention}#1#{} selected card"
+        }
+      },
+      c_roses_prince_of_wands = {
+        name = "Prince of Wands",
+        text = {
+          "Enhances {C:attention}#1#{}",
+          "selected cards to",
+          "{C:attention}#2#s{}"
+        }
+      }, 
     },
         paperback_ego_gift = {
       c_roses_holy_spear = {
@@ -205,14 +257,6 @@ return {
       }
     },
     Other = {
-            roses_energized = {
-        name = "Energized",
-        text = {
-          "Cannot be copied by",
-          "{C:attention}#1#{} or",
-          "{C:attention}#2#{}",
-        }
-      },
             perma_roses_balance={
                 text={
                     "{C:roses_plasma}Balance{} {C:attention}#1#%{} of chips and mult when scored",
@@ -259,15 +303,20 @@ return {
             roses_indigo_clip = {
                 name = "Indigo Clip",
                 text = {
-          "Once per round, {C:green}#1# in #2#{} chance",
-          "to create the {C:planet}Planet{} card for",
-          "{C:attention}played hand{} when {C:attention}held in hand{}.",
-          "Odds increase by {C:attention}#3#{}",
-          "for each played {C:attention}Clip{}",
-          "{C:inactive}(Resets after played hand){}",
-          "{C:inactive}(Currently #4#)"
+          "If {C:attention}played hand{} contains a clip ",
+          "while this clip is {C:attention}held in hand{},",
+          "{C:green}#1# in #2#{} chance to create the",
+          "{C:planet}Planet{} card for {C:attention}played hand{}"
             }
-        }
+        },
+             roses_polychrome_clip = {
+                name = "Polychrome Clip",
+                text = { 
+                "Has a {C:attention}random{} effect if a",
+                "clip is {C:attention}held in hand{} or {C:attention}played{}"
+            },
+            
+        },
     }
 },
     misc = {

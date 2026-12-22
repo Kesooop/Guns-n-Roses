@@ -14,7 +14,7 @@ SMODS.Consumable {
   },
   set = "Spectral",
   atlas = 'consumables',
-  pos = { x = 2, y = 0 },
+  pos = { x = 0, y = 2 },
 
   hidden = true,
   soul_set = "paperback_minor_arcana",
@@ -54,7 +54,7 @@ use = function(self, card, context )
                      change_shop_size(card.ability.extra.shop_mod)
                      SMODS.change_booster_limit(card.ability.extra.booster_mod)
                      SMODS.change_voucher_limit(card.ability.extra.voucher_mod)
-                     G.GAME.apostle_shopminus = shopminus + 1
+                     G.GAME.apostle_vouchminus = vouchminus + 1
               elseif count == 1 then
                   play_sound('timpani')
                      change_shop_size(card.ability.extra.shop_mod)
@@ -63,7 +63,7 @@ use = function(self, card, context )
                 elseif count == 2 then
                   play_sound('timpani')
                      change_shop_size(card.ability.extra.shop_mod)
-                     G.GAME.apostle_vouchminus = vouchminus + 1
+                     G.GAME.apostle_shopminus = shopminus + 1
                   else
                   play_sound('timpani')
                     PB_UTIL.show_nope_text(card, G.C.PAPERBACK_MINOR_ARCANA)

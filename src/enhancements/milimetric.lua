@@ -7,7 +7,7 @@ SMODS.Enhancement {
     },
     config ={
             xmult = 1,
-            xmult_mod = 0.1
+            xmult_mod = 0.25
     },
         loc_vars = function(self, info_queue, card)
         return { 

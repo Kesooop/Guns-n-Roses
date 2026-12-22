@@ -8,30 +8,6 @@ SMODS.Atlas {
     py = 95
 }
 SMODS.Atlas {
-    key = 'hc_cards',
-    path = 'hc_cards.png',
-    px = 71,
-    py = 95
-}
-SMODS.Atlas {
-    key = 'lc_cards',
-    path = 'lc_cards.png',
-    px = 71,
-    py = 95
-}
-SMODS.Atlas {
-    key = 'hc_ui',
-    path = 'hc_ui.png',
-    px = 71,
-    py = 95
-}
-SMODS.Atlas {
-    key = 'lc_ui',
-    path = 'lc_ui.png',
-    px = 71,
-    py = 95
-}
-SMODS.Atlas {
     key = 'consumables',
     path = 'consumables.png',
     px = 71,
@@ -83,5 +59,6 @@ SMODS.load_file("utilities/misc_functions.lua")()
 SMODS.load_file("utilities/functions.lua")()
 
 PB_UTIL.register_items(PB_UTIL.ENABLED_MINOR_ARCANA, "src/consumables")
+PB_UTIL.register_items(PB_UTIL.ENABLED_THOTH_MINOR_ARCANA, "src/consumables/thoth")
 PB_UTIL.register_items(PB_UTIL.ENABLED_SPECTRALS, "src/consumables")
 

@@ -17,7 +17,9 @@ SMODS.current_mod.calculate = function(self, context)
                     table.insert(retriggers[v.ability.roses_retrigger_card], {repetitions = 1, message_card = v, pre_func = function()
                         if vv ~= 1 then
                             local eff = vv.retriggers
+                            if eff then 
                             SMODS.calculate_effect(eff, eff.card)
+                            end
                         end
                     end})
                 end
@@ -110,7 +112,19 @@ PB_UTIL.ENABLED_MINOR_ARCANA = {
   "paige_of_relics",
   "knight_of_relics",
   "queen_of_relics",
-  "king_of_relics", -- RELICS
+  "king_of_relics", -- RELICS (actually vessels but idonwana change the names rn)
+}
+PB_UTIL.ENABLED_THOTH_MINOR_ARCANA = {
+  "princess_of_cups",
+  "prince_of_cups",
+ -- "princess_of_wands",
+  "prince_of_wands",
+ -- "princess_of_swords",
+ -- "prince_of_swords",
+ -- "princess_of_pentacles",
+ -- "prince_of_pentacles",
+ -- "princess_of_vessels",
+ -- "prince_of_vessels",
 }
 PB_UTIL.ENABLED_SPECTRALS = {
   "apostle_of_relics"
